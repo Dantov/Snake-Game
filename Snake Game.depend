@@ -1,0 +1,22 @@
+# depslib dependency file v1.0
+1796340566 source:/home/dantov/c/Snake Game/snake_game.c
+	<stdio.h>
+	<stdlib.h>
+	<time.h>
+	<sys/time.h>
+	<ncurses.h>
+	<unistd.h>
+	"snake_game_funct.h"
+
+1796423727 /home/dantov/c/Snake Game/snake_game_funct.h
+
+1796424496 source:/home/dantov/c/Snake Game/snake_game_funct.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<time.h>
+	<sys/time.h>
+	<ncurses.h>
+	<unistd.h>
+	"snake_game_funct.h"
+
