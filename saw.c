@@ -1,18 +1,21 @@
 #include <stdio.h>
 #include <stdlib.h>
-#include <string.h>
+//#include <string.h>
 #include <time.h>
 #include <sys/time.h>
 #include <ncurses.h>
 #include <unistd.h>
 
-
+#include "snake_game_funct.h"
+#include "snake.h"
+#include "cookies.h"
 #include "saw.h"
 
 cookies *saw = NULL;
 
 int printSaw_symNum = 0, printSaw_tOut = 50;
 long printSawTime = 0;
+
 void printSaw(int * y, int * x)
 {
     attrset( COLOR_PAIR(1) );
@@ -105,6 +108,7 @@ void checkMoveSaw(int moveVect)
         break;
     }
 }
+
 void moveSaw()
 {
     if ( time_now_ms() < (saw->moveCurrTime + saw->movetimeOut) ) return;
@@ -131,7 +135,7 @@ int consumeSaw()
 {
     if (Snake_Head->currY == saw->y && Snake_Head->currX == saw->x)
     {
-        if (snakeLenght == 1) return 2;
+        if (snakeLength == 1) return 2;
         timeout(-1);
         free(saw);
         saw = NULL;

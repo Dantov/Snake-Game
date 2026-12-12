@@ -34,6 +34,7 @@
 		<Unit filename="cookies.c">
 			<Option compilerVar="CC" />
 		</Unit>
+		<Unit filename="cookies.h" />
 		<Unit filename="saw.c">
 			<Option compilerVar="CC" />
 		</Unit>
@@ -41,6 +42,7 @@
 		<Unit filename="snake.c">
 			<Option compilerVar="CC" />
 		</Unit>
+		<Unit filename="snake.h" />
 		<Unit filename="snake_game.c">
 			<Option compilerVar="CC" />
 		</Unit>

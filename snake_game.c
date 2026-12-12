@@ -11,10 +11,11 @@
 
 // gettin access to macros and extern variables
 #include "snake_game_funct.h"
+#include "snake.h"
+#include "cookies.h"
 #include "saw.h"
 
-// you must define extern variables one time
-int cur_term_rows=0, cur_term_cols=0;
+
 
 int main(int argc, char **argv)
 {

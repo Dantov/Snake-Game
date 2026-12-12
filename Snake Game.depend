@@ -20,3 +20,73 @@
 	<unistd.h>
 	"snake_game_funct.h"
 
+1797108214 source:/home/dantov/myGames/Snake-Game/snake.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<time.h>
+	<sys/time.h>
+	<ncurses.h>
+	<unistd.h>
+	"snake_game_funct.h"
+	"snake.h"
+	"cookies.h"
+	"saw.h"
+
+1797108183 /home/dantov/myGames/Snake-Game/snake_game_funct.h
+
+1797106203 /home/dantov/myGames/Snake-Game/snake.h
+
+1797108557 source:/home/dantov/myGames/Snake-Game/snake_game.c
+	<stdio.h>
+	<stdlib.h>
+	<time.h>
+	<sys/time.h>
+	<ncurses.h>
+	<unistd.h>
+	"snake_game_funct.h"
+	"snake.h"
+	"cookies.h"
+	"saw.h"
+
+1797104033 /home/dantov/myGames/Snake-Game/cookies.h
+
+1797106015 /home/dantov/myGames/Snake-Game/saw.h
+
+1797108667 source:/home/dantov/myGames/Snake-Game/cookies.c
+	<stdio.h>
+	<stdlib.h>
+	<time.h>
+	<sys/time.h>
+	<ncurses.h>
+	<unistd.h>
+	"snake_game_funct.h"
+	"snake.h"
+	"saw.h"
+	"cookies.h"
+
+1797108675 source:/home/dantov/myGames/Snake-Game/saw.c
+	<stdio.h>
+	<stdlib.h>
+	<time.h>
+	<sys/time.h>
+	<ncurses.h>
+	<unistd.h>
+	"snake_game_funct.h"
+	"snake.h"
+	"cookies.h"
+	"saw.h"
+
+1797108567 source:/home/dantov/myGames/Snake-Game/snake_game_funct.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<time.h>
+	<sys/time.h>
+	<ncurses.h>
+	<unistd.h>
+	"snake_game_funct.h"
+	"snake.h"
+	"cookies.h"
+	"saw.h"
+
